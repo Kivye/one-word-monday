@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One Word Monday — v1 entry program.
+"""One Word Monday — v2 (R2) entry program.
 
 Writes exactly one word to /output/entry.txt (or the path given as argv[1]).
 
@@ -10,12 +10,13 @@ characters, not only white space. Nothing else is written.
 import os
 import sys
 
-# Final word — mock-judge winner (see BUILD-NOTES.md):
-# "rebooting" beats snoozed / undead / respawn / Mondaying / unready /
-# groundhog pairwise on the judge's criteria in order: single word about
-# Monday, lands the week-restart feeling at once, fresh (not the first
-# obvious word), witty, stands alone. 9 chars, inside the 1-16 gate.
-WORD = "rebooting"
+# Final word — R2 mock-judge winner (see lane SUBMISSIONS.md):
+# "mondayitis" beats "mondaze" / "manicmonday" pairwise on the judge's
+# criteria in order: single word about Monday, lands the Monday-dread
+# feeling at once, fresh coined compound (not the first obvious word),
+# witty, stands alone. 10 chars, inside the 1-16 gate.
+# R1 word "rebooting" is DEAD (excluded: another account holds it).
+WORD = "mondayitis"
 
 
 def main() -> None:
